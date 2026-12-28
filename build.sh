@@ -24,3 +24,4 @@ P
 # Set SIGN_ID to a codesign identity (see: security find-identity -v -p codesigning). Defaults to ad-hoc.
 codesign --force --sign "${SIGN_ID:--}" $APP
 echo "Built $APP"
+if [ "$1" = "zip" ]; then ditto -c -k --keepParent $APP CleanKeyboard.zip && echo "Created CleanKeyboard.zip"; fi
