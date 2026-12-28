@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CleanKeyboard — lock your Mac keyboard to clean it</title>
+<meta name="description" content="Free macOS app that disables your keyboard with one click so you can wipe it clean, then re-enables it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <pre class="banner">┌─[ CLEANKEYBOARD v1.0 ]──────────────────────┐
+│  lock your keys. wipe your board. unlock.   │
+└─────────────────────────────────────────────┘</pre>
+
+  <p class="cmd"><span>adi@mac ~ %</span> ./cleankeyboard --lock<span class="cursor">▍</span></p>
+
+  <h1>Clean your Mac keyboard<br>without typing a thing.</h1>
+  <p class="lead">CleanKeyboard disables every key with one click, so you can wipe, brush and spray without opening apps, sending messages or deleting files by accident. Click again to get your keyboard back.</p>
+
+  <a class="download" href="https://github.com/Asjdnnc/cleanKeyboard/releases/latest/download/CleanKeyboard.zip">
+    <span class="dl-main">[ ↓ DOWNLOAD FOR MAC ]</span>
+    <span class="dl-sub">free · macOS 11+ · Apple Silicon</span>
+  </a>
+
+  <div class="demo" aria-hidden="true">
+    <div class="btn off">[ ○ UNLOCKED ]  keyboard enabled — click to lock</div>
+    <div class="btn on">[ ● LOCKED ]  keyboard disabled — click to unlock</div>
+  </div>
+
+  <section>
+    <h2>## features</h2>
+    <ul class="features">
+      <li><b>One-click lock</b> Big toggle button. Mouse and trackpad keep working.</li>
+      <li><b>Live key preview</b> Pressed keys light up red on an on-screen keyboard while locked.</li>
+      <li><b>Emergency unlock</b> Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>K</kbd> any time.</li>
+      <li><b>Tiny and private</b> About 200 KB. No account, no network, no tracking.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>## install</h2>
+    <ol class="steps">
+      <li><span>1</span><div>Click <b>Download for Mac</b> above and unzip <code>CleanKeyboard.zip</code>.</div></li>
+      <li><span>2</span><div>Drag <b>CleanKeyboard.app</b> into your <b>Applications</b> folder.</div></li>
+      <li><span>3</span><div>Open it. If macOS says it can't verify the developer, right-click the app → <b>Open</b> → <b>Open</b>.</div></li>
+      <li><span>4</span><div>Allow it in <b>System Settings → Privacy &amp; Security → Accessibility</b>, then quit and reopen the app.</div></li>
+      <li><span>5</span><div>Click the big button to lock. Clean. Click again to unlock.</div></li>
+    </ol>
+    <p class="note">If macOS says the app is "damaged", run this once in Terminal:<br>
+      <code>xattr -dr com.apple.quarantine /Applications/CleanKeyboard.app</code></p>
+  </section>
+
+  <footer>
+    <a href="https://github.com/Asjdnnc/cleanKeyboard">source on GitHub</a> · works on Apple Silicon Macs (M1 and newer)
+  </footer>
+</main>
+</body>
+</html>
